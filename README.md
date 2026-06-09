@@ -1,39 +1,44 @@
-<h1>
-  Hi there, I am Kartik </p>
-  <img src="https://media.tenor.com/Pr1SLLaw6ssAAAAm/p1.webp"/>
-</h1>
+<h1 align="center">Hi there, welcome to my GitHub!</h1>
+<h3 align="center">Data Science Student | Aspiring Machine Learning Engineer</h3>
 
-## About Me:
-<img align="right" width=200px height=150px alt="side_sticker" src="https://media.tenor.com/Xqae1hr-ATwAAAAm/lain-onesie.webp" />
+<p align="center">
+  <a href="mailto:heykartik9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/kartik-kumar-89a19a3a7/">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
-- I am a Data Science Student from India
-- I work on Machine Learning, Computer Vision, Data Science
-- Working on Building Deployable and portfolio grade products
-- Looking for work
-- How to reach me: heykartik9@gmail.com
+---
 
-<br>
+## About Me
+
+- I'm a Data Science student based in India, and I love turning raw data into meaningful insights.
+- I spend most of my time working with Machine Learning, Computer Vision, and Predictive Analytics.
+- My goal is to build practical, deployable products that solve real problems, rather than just writing code that sits on a local machine.
+- I'm currently looking for entry-level roles or internships where I can learn from a team and contribute to actual corporate projects.
 
 ---
 
 ## Tech Stack
 
 | Category | Technologies |
-|--------|-------------|
-| **Frontend** | React, JavaScript, HTML, CSS |
-| **AI / ML** | Python, TensorFlow, Keras, Pytorch, Scikit-Learn, OpenCV, Hugging Face |
-| **Databases** | MySQL, SQLite |
-| **Dev & Deployment** | Git, GitHub, Docker (Basic), Render, Streamlit |
-| **Visualization** | Tableau, Matplotlib, Seaborn |
+|---|---|
+| **AI & ML** | Python, TensorFlow, Keras, PyTorch, Scikit-Learn, OpenCV, Hugging Face |
+| **Data Tools** | SQL (MySQL, SQLite), Pandas, Tableau, Matplotlib, Seaborn |
+| **Web Basics** | JavaScript, React, HTML, CSS |
+| **Deployment** | Git, GitHub, Docker, Render, Streamlit |
 
 ---
 
-## Other Interests
+## Featured Projects
 
-| Favourite Novel | Favourite Anime | Favourite Manga | Favourite Video Game |
-|-----------------|-----------------|-----------------|-------------------|
-| <a href="https://en.wikipedia.org/wiki/Project_Hail_Mary"> <img width=130px height=210px src="https://upload.wikimedia.org/wikipedia/en/thumb/a/ad/Project_Hail_Mary%2C_First_Edition_Cover_%282021%29.jpg/250px-Project_Hail_Mary%2C_First_Edition_Cover_%282021%29.jpg" /> </a> | <a href="https://en.wikipedia.org/wiki/Serial_Experiments_Lain"> <img width=130px height=210px src="https://upload.wikimedia.org/wikipedia/en/3/32/Serial_Experiments_Lain_DVD_vol_1.jpg" /> </a> | <a href="https://en.wikipedia.org/wiki/Welcome_Back,_Alice"> <img width=130px height=210px src="https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Welcome_Back%2C_Alice_volume_1_cover.jpg/250px-Welcome_Back%2C_Alice_volume_1_cover.jpg" /> </a> | <p align="center" > <a href="https://en.wikipedia.org/wiki/Silent_Hill_2"> <img width=130px height=210px src="https://upload.wikimedia.org/wikipedia/en/thumb/9/95/Silent_Hill_2.jpg/250px-Silent_Hill_2.jpg" /> </a> </p> 
+- **Bank Customer Churn Predictor:** Built a complete machine learning pipeline to predict if a customer will leave a bank, including data analysis, model training, and a web interface.
+- **Handwritten Digit Recognizer:** Created a computer vision app that identifies handwritten numbers, focusing on fixing messy, real-world image data.
 
+---
 
+## Outside of Code
 
-<p align="right" ><img width=35px height=35px src="https://media.tenor.com/7EIXxL6KTl4AAAAi/trans-transgender-flag.gif"/> </p>
+When I'm away from the keyboard, I like to unplug and recharge. I'm a big fan of reading science fiction, getting invested in narrative-focused video games, and exploring how technology intersects with everyday life. I believe that having hobbies outside of tech makes me a better, more creative problem-solver when I am coding.
